@@ -1,0 +1,1147 @@
+﻿Log file open, 12/17/22 21:38:00
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: Final
+LogInit: Display: Project file not found: ../../../Final/Final.uproject
+LogInit: Display: 	Attempting to find via project info helper.
+LogUProjectInfo: Found projects:
+LogPakFile: Display: Found Pak file ../../../Final/Content/Paks/Final-WindowsNoEditor.pak attempting to mount.
+LogPakFile: Display: Mounting pak file ../../../Final/Content/Paks/Final-WindowsNoEditor.pak.
+LogPakFile: PakFile PrimaryIndexSize=152278
+LogPakFile: PakFile PathHashIndexSize=84799
+LogPakFile: PakFile FullDirectoryIndexSize=169335
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile '../../../Final/Content/Paks/Final-WindowsNoEditor.pak' (chunk index -1, root '../../../') mounted
+LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:../../../ File:../../../Final/Content/Paks/Final-WindowsNoEditor.pak)
+LogPakFile: OnPakFileMounted2Time == 0.000025
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 35 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 0.075884
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +9:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin PixWinPlugin
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin OpenImageDenoise
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin MagicLeapLightEstimation
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin SteamVR
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogLuminAPIImpl: Warning: MLSDK not found.  This likely means the MLSDK environment variable is not set.
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogOculusPluginWrapper: OculusPlugin initialized successfully
+LogHMD: Failed initializing OVRPlugin 1.59.0
+LogInit: Build: ++UE4+Release-4.27-CL-18319896
+LogInit: Engine Version: 4.27.2-18319896+++UE4+Release-4.27
+LogInit: Compatible Engine Version: 4.27.0-17155196+++UE4+Release-4.27
+LogInit: Net CL: 17155196
+LogInit: OS: Windows 10 (Release 2009) (), CPU: Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz, GPU: Intel(R) UHD Graphics
+LogInit: Compiled (64-bit): Nov 30 2021 07:26:28
+LogInit: Compiled with Visual C++: 19.16.27032.01
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.27
+LogInit: Command Line: 
+LogInit: Base Directory: C:/Users/안가현/Documents/Unreal Projects/Final/WindowsNoEditor/Engine/Binaries/Win64/
+LogInit: Allocator: binned2
+LogInit: Installed Engine Build: 0
+LogDevObjectVersion: Number of dev versions registered: 29
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 14
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 47
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 1
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogInit: Presizing for max 2097152 objects, including 1 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [../../../Final/Saved/Config/WindowsNoEditor/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogStreaming: Display: Async Loading initialized: Event Driven Loader: true, Async Loading Thread: false, Async Post Load: true
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+LogConfig: Setting CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[r.setres:1280x720]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[fx.NiagaraAllowRuntimeScalabilityChanges:1]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [../../../Final/Saved/Config/WindowsNoEditor/Engine.ini]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [../../../Final/Saved/Config/WindowsNoEditor/Engine.ini]
+[2022.12.17-12.38.01:097][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [../../../Final/Saved/Config/WindowsNoEditor/Engine.ini]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2022.12.17-12.38.01:097][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [../../../Final/Saved/Config/WindowsNoEditor/Engine.ini]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Setting CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2022.12.17-12.38.01:098][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [../../../Final/Saved/Config/WindowsNoEditor/Engine.ini]
+[2022.12.17-12.38.01:105][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Setting CVar [[fx.Niagara.QualityLevel:3]]
+[2022.12.17-12.38.01:105][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2022.12.17-12.38.01:106][  0]LogInit: Selected Device Profile: [WindowsNoEditor]
+[2022.12.17-12.38.01:106][  0]LogInit: Applying CVar settings loaded from the selected device profile: [WindowsNoEditor]
+[2022.12.17-12.38.01:106][  0]LogHAL: Display: Platform has ~ 16 GB [16938737664 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2022.12.17-12.38.01:106][  0]LogInit: Going up to parent DeviceProfile [Windows]
+[2022.12.17-12.38.01:106][  0]LogInit: Going up to parent DeviceProfile []
+[2022.12.17-12.38.01:106][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2022.12.17-12.38.01:106][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[fx.Niagara.QualityLevel:3]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [../../../Final/Saved/Config/WindowsNoEditor/Scalability.ini]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Setting CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2022.12.17-12.38.01:107][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [../../../Final/Saved/Config/WindowsNoEditor/Engine.ini]
+[2022.12.17-12.38.01:107][  0]LogInit: Computer: DESKTOP-V2RUCTU
+[2022.12.17-12.38.01:107][  0]LogInit: User: 안가현
+[2022.12.17-12.38.01:107][  0]LogInit: CPU Page size=4096, Cores=6
+[2022.12.17-12.38.01:107][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2022.12.17-12.38.01:107][  0]LogMemory: Memory total: Physical=15.8GB (16GB approx)
+[2022.12.17-12.38.01:107][  0]LogMemory: Platform Memory Stats for WindowsNoEditor
+[2022.12.17-12.38.01:107][  0]LogMemory: Process Physical Memory: 82.61 MB used, 82.61 MB peak
+[2022.12.17-12.38.01:107][  0]LogMemory: Process Virtual Memory: 84.91 MB used, 84.91 MB peak
+[2022.12.17-12.38.01:107][  0]LogMemory: Physical Memory: 5901.29 MB used,  10252.75 MB free, 16154.04 MB total
+[2022.12.17-12.38.01:107][  0]LogMemory: Virtual Memory: 134192776.00 MB used,  24949.29 MB free, 134217728.00 MB total
+[2022.12.17-12.38.01:109][  0]LogWindows: WindowsPlatformFeatures enabled
+[2022.12.17-12.38.01:118][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2022.12.17-12.38.01:118][  0]LogInit: Using OS detected language (ko-KR).
+[2022.12.17-12.38.01:118][  0]LogInit: Using OS detected locale (ko-KR).
+[2022.12.17-12.38.01:118][  0]LogTextLocalizationManager: No localization for 'ko-KR' exists, so 'en' will be used for the language.
+[2022.12.17-12.38.01:118][  0]LogTextLocalizationManager: No localization for 'ko-KR' exists, so 'en' will be used for the locale.
+[2022.12.17-12.38.01:144][  0]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2022.12.17-12.38.01:153][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2022.12.17-12.38.01:153][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2022.12.17-12.38.01:169][  0]LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+[2022.12.17-12.38.01:174][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2022.12.17-12.38.01:174][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2022.12.17-12.38.01:174][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2022.12.17-12.38.01:174][  0]LogD3D11RHI: D3D11 adapters:
+[2022.12.17-12.38.01:257][  0]LogD3D11RHI:    0. 'NVIDIA GeForce GTX 1660 Ti with Max-Q Design' (Feature Level 11_0)
+[2022.12.17-12.38.01:257][  0]LogD3D11RHI:       5991/0/8077 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:1, VendorId:0x10de
+[2022.12.17-12.38.01:284][  0]LogD3D11RHI:    1. 'Intel(R) UHD Graphics' (Feature Level 11_0)
+[2022.12.17-12.38.01:284][  0]LogD3D11RHI:       128/0/8077 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x8086
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:    2. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:       0/0/8077 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI: Chosen D3D11 Adapter:
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:     Description : NVIDIA GeForce GTX 1660 Ti with Max-Q Design
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:     VendorId    : 10de
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:     DeviceId    : 2191
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:     SubSysId    : 87af103c
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:     Revision    : 00a1
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:     DedicatedVideoMemory : 6282018816 bytes
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:     SharedSystemMemory : 8469368832 bytes
+[2022.12.17-12.38.01:286][  0]LogD3D11RHI:     AdapterLuid : 0 76921
+[2022.12.17-12.38.01:290][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2022.12.17-12.38.01:290][  0]LogD3D11RHI:     GPU DeviceId: 0x2191 (for the marketing name, search the web for "GPU Device Id")
+[2022.12.17-12.38.01:290][  0]LogWindows: EnumDisplayDevices:
+[2022.12.17-12.38.01:290][  0]LogWindows:    0. 'Intel(R) UHD Graphics' (P:1 D:1)
+[2022.12.17-12.38.01:290][  0]LogWindows:    1. 'Intel(R) UHD Graphics' (P:0 D:0)
+[2022.12.17-12.38.01:290][  0]LogWindows:    2. 'Intel(R) UHD Graphics' (P:0 D:0)
+[2022.12.17-12.38.01:291][  0]LogWindows:    3. 'NVIDIA GeForce GTX 1660 Ti with Max-Q Design' (P:0 D:0)
+[2022.12.17-12.38.01:291][  0]LogWindows:    4. 'NVIDIA GeForce GTX 1660 Ti with Max-Q Design' (P:0 D:0)
+[2022.12.17-12.38.01:291][  0]LogWindows:    5. 'NVIDIA GeForce GTX 1660 Ti with Max-Q Design' (P:0 D:0)
+[2022.12.17-12.38.01:291][  0]LogWindows:    6. 'NVIDIA GeForce GTX 1660 Ti with Max-Q Design' (P:0 D:0)
+[2022.12.17-12.38.01:291][  0]LogWindows: DebugString: PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter PrimaryIsNotTheChoosenAdapter FoundDriverCount:4 
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     Adapter Name: NVIDIA GeForce GTX 1660 Ti with Max-Q Design
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:   Driver Version: 512.78 (internal:30.0.15.1278, unified:512.78)
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:      Driver Date: 5-5-2022
+[2022.12.17-12.38.01:291][  0]LogRHI: Texture pool is 4193 MB (70% of 5991 MB)
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI: Creating D3DDevice using adapter:
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     Description : NVIDIA GeForce GTX 1660 Ti with Max-Q Design
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     VendorId    : 10de
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     DeviceId    : 2191
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     SubSysId    : 87af103c
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     Revision    : 00a1
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     DedicatedVideoMemory : 6282018816 bytes
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     SharedSystemMemory : 8469368832 bytes
+[2022.12.17-12.38.01:291][  0]LogD3D11RHI:     AdapterLuid : 0 76921
+[2022.12.17-12.38.01:344][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2022.12.17-12.38.01:344][  0]LogD3D11RHI: Async texture creation enabled
+[2022.12.17-12.38.01:344][  0]LogD3D11RHI: Array index from any shader is supported
+[2022.12.17-12.38.01:362][  0]LogD3D11RHI: GPU Timing Frequency: 1000.000000 (Debug: 2 2)
+[2022.12.17-12.38.01:394][  0]LogRHI: GeForceNow SDK initialized: 1
+[2022.12.17-12.38.01:394][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2022.12.17-12.38.01:396][  0]LogShaderLibrary: Display: Using ../../../Final/Content/ShaderArchive-Global-PCD3D_SM5.ushaderbytecode for material shader code. Total 1951 unique shaders.
+[2022.12.17-12.38.01:396][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library Global
+[2022.12.17-12.38.01:396][  0]LogShaderLibrary: Display: Logical shader library 'Global' has been created, components 1
+[2022.12.17-12.38.01:397][  0]LogTemp: Warning: Clearing the OS Cache
+[2022.12.17-12.38.01:397][  0]LogODSC: ODSC Thread active.
+[2022.12.17-12.38.01:398][  0]LogPakFile: New pak file ../../../Final/Content/Paks/Final-WindowsNoEditor.pak added to pak precacher.
+[2022.12.17-12.38.01:417][  0]LogSlate: Using FreeType 2.10.0
+[2022.12.17-12.38.01:417][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2022.12.17-12.38.01:474][  0]LogShaderLibrary: Display: Using ../../../Final/Content/ShaderArchive-Final-PCD3D_SM5.ushaderbytecode for material shader code. Total 3226 unique shaders.
+[2022.12.17-12.38.01:474][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library Final
+[2022.12.17-12.38.01:474][  0]LogShaderLibrary: Display: Logical shader library 'Final' has been created, components 1
+[2022.12.17-12.38.01:474][  0]LogRHI: Display: Opened pipeline cache after state change and enqueued 0 of 0 tasks for precompile.
+[2022.12.17-12.38.01:474][  0]LogShaderLibrary: Display: Using ../../../Final/Content/ShaderArchive-Final-PCD3D_SM5.ushaderbytecode for material shader code. Total 3226 unique shaders.
+[2022.12.17-12.38.01:474][  0]LogShaderLibrary: Display: Cooked Context: Using Shared Shader Library Final
+[2022.12.17-12.38.01:474][  0]LogRHI: Display: Opened pipeline cache after state change and enqueued 0 of 0 tasks for precompile.
+[2022.12.17-12.38.01:474][  0]LogRHI: Display: Failed to open default shader pipeline cache for Final using shader platform 0.
+[2022.12.17-12.38.01:474][  0]LogRHI: Display: Failed to open default shader pipeline cache for Final using shader platform 0.
+[2022.12.17-12.38.01:474][  0]LogInit: Using OS detected language (ko-KR).
+[2022.12.17-12.38.01:474][  0]LogInit: Using OS detected locale (ko-KR).
+[2022.12.17-12.38.01:475][  0]LogTextLocalizationManager: No localization for 'ko-KR' exists, so 'en' will be used for the language.
+[2022.12.17-12.38.01:475][  0]LogTextLocalizationManager: No localization for 'ko-KR' exists, so 'en' will be used for the locale.
+[2022.12.17-12.38.01:476][  0]LogTextLocalizationManager: Compacting localization data took   0.68ms
+[2022.12.17-12.38.01:476][  0]LogAssetRegistry: FAssetRegistry took 0.0012 seconds to start up
+[2022.12.17-12.38.01:539][  0]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.01:539][  0]LogPackageLocalizationCache: Processed 26 localized package path(s) for 1 prioritized culture(s) in 0.000049 seconds
+[2022.12.17-12.38.01:544][  0]LogSerialization: Display: AllowBulkDataInIoStore: 'true'
+[2022.12.17-12.38.01:544][  0]LogInit: Selected Device Profile: [WindowsNoEditor]
+[2022.12.17-12.38.01:545][  0]LogInit: Active device profile: [0000021232F73C40][00000212221ADB70 49] WindowsNoEditor
+[2022.12.17-12.38.01:545][  0]LogInit: Profiles: [0000021232F73F40][000002122DD624A0 49] Windows, [0000021232F73C40][00000212221ADB70 49] WindowsNoEditor, 
+[2022.12.17-12.38.01:559][  0]LogNetVersion: Final 1.0.0, NetCL: 17155196, EngineNetVer: 17, GameNetVer: 0 (Checksum: 3762199360)
+[2022.12.17-12.38.01:592][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2022.12.17-12.38.01:592][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2022.12.17-12.38.01:593][  0]LogHMD: PokeAHoleMaterial loaded successfully
+[2022.12.17-12.38.01:608][  0]LogMoviePlayer: Initializing movie player
+[2022.12.17-12.38.01:609][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: A6A4848840FB55E213226C9CE2C8BD42 | Instance: C47520924AB3C39BE23B77B59CD63B40 (DESKTOP-V2RUCTU-16400).
+[2022.12.17-12.38.01:610][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2022.12.17-12.38.01:610][  0]LogOcInput: OculusInput pre-init called
+[2022.12.17-12.38.01:614][  0]LogUObjectArray: 15771 objects as part of root set at end of initial load.
+[2022.12.17-12.38.01:614][  0]LogUObjectArray: 2 objects are not in the root set, but can never be destroyed because they are in the DisregardForGC set.
+[2022.12.17-12.38.01:614][  0]LogUObjectAllocator: 3198280 out of 0 bytes used by permanent object pool.
+[2022.12.17-12.38.01:614][  0]LogUObjectArray: CloseDisregardForGC: 15771/15771 objects in disregard for GC pool
+[2022.12.17-12.38.01:615][  0]LogEngine: Initializing Engine...
+[2022.12.17-12.38.01:617][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2022.12.17-12.38.01:617][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2022.12.17-12.38.01:617][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2022.12.17-12.38.01:668][  0]LogInit: Initializing FReadOnlyCVARCache
+[2022.12.17-12.38.01:668][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2022.12.17-12.38.01:668][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2022.12.17-12.38.01:668][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2022.12.17-12.38.01:668][  0]LogAudio: Display: Audio Device Manager Initialized
+[2022.12.17-12.38.01:668][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2022.12.17-12.38.01:668][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.12.17-12.38.01:668][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.12.17-12.38.01:668][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.12.17-12.38.01:668][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.12.17-12.38.01:668][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.12.17-12.38.01:668][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2022.12.17-12.38.01:668][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.12.17-12.38.01:668][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.12.17-12.38.01:669][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.12.17-12.38.01:669][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.12.17-12.38.01:669][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.12.17-12.38.01:669][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2022.12.17-12.38.01:675][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2022.12.17-12.38.01:686][  0]LogAudioMixer: Display: 0: FrontLeft
+[2022.12.17-12.38.01:686][  0]LogAudioMixer: Display: 1: FrontRight
+[2022.12.17-12.38.01:706][  0]LogAudioMixer: Display: Using Audio Device Speaker(Realtek(R) Audio)
+[2022.12.17-12.38.01:707][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.12.17-12.38.01:708][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.12.17-12.38.01:708][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.12.17-12.38.01:709][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2022.12.17-12.38.01:709][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2022.12.17-12.38.01:709][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2022.12.17-12.38.01:709][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2022.12.17-12.38.01:709][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2022.12.17-12.38.01:709][  0]LogInit: FAudioDevice initialized.
+[2022.12.17-12.38.01:710][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2022.12.17-12.38.01:710][  0]LogInit: Texture streaming: Enabled
+[2022.12.17-12.38.01:710][  0]LogStreaming: Error: Couldn't find file for package /Game/GameInstance requested by async loading code. NameToLoad: /Game/GameInstance
+[2022.12.17-12.38.01:710][  0]LogStreaming: Error: Found 0 dependent packages...
+[2022.12.17-12.38.01:710][  0]LogEngine: Error: Unable to load GameInstance Class '/Game/GameInstance.GameInstance_C'. Falling back to generic UGameInstance.
+[2022.12.17-12.38.01:712][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2022.12.17-12.38.01:712][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.12.17-12.38.01:713][  0]LogInit: Display: Game Engine Initialized.
+[2022.12.17-12.38.01:714][  0]LogInit: Display: Starting Game.
+[2022.12.17-12.38.01:714][  0]LogNet: Browse: /Game/Level/Lobby?Name=Player
+[2022.12.17-12.38.01:714][  0]LogLoad: LoadMap: /Game/Level/Lobby?Name=Player
+[2022.12.17-12.38.01:714][  0]LogWorld: BeginTearingDown for /Temp/Untitled_3
+[2022.12.17-12.38.01:715][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.01:715][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.01:717][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.01:718][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.63ms
+[2022.12.17-12.38.01:908][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.01:909][  0]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.01:910][  0]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.01:920][  0]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.01
+[2022.12.17-12.38.01:921][  0]LogWorld: Bringing up level for play took: 0.010788
+[2022.12.17-12.38.01:925][  0]LogLoad: Took 0.210866 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.02:006][  0]LogSlate: Took 0.000278 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2022.12.17-12.38.02:019][  0]LogRenderer: Reallocating scene render targets to support 1536x864 Format 10 NumSamples 1 (Frame:1).
+[2022.12.17-12.38.02:019][  0]LogRHI: Display: ShaderPipelineCache: Paused Batching. 1
+[2022.12.17-12.38.02:019][  0]LogPakFile: AllPaks IndexSizes: DirectoryHashSize=527564, PathHashSize=16, EntriesSize=155648, TotalSize=683228
+[2022.12.17-12.38.02:019][  0]LogRHI: Display: ShaderPipelineCache: Resumed Batching. 0
+[2022.12.17-12.38.02:020][  0]LogRHI: Display: ShaderPipelineCache: Batching Resumed.
+[2022.12.17-12.38.02:020][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2022.12.17-12.38.02:020][  0]LogLoad: (Engine Initialization) Total time: 1.17 seconds
+[2022.12.17-12.38.02:129][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2022.12.17-12.38.02:136][  1]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482522] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.02:146][  1]LogSlate: Took 0.007664 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' (3848K)
+[2022.12.17-12.38.02:318][  2]LogRenderer: Reallocating scene render targets to support 128x128 Format 10 NumSamples 1 (Frame:1).
+[2022.12.17-12.38.02:353][  2]LogRenderer: Reallocating scene render targets to support 1536x864 Format 10 NumSamples 1 (Frame:2).
+[2022.12.17-12.38.02:522][  8]LogPakFile: Precache HighWater 16MB
+
+[2022.12.17-12.38.02:626][ 15]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482522] 로비로 이동합니다.
+[2022.12.17-12.38.03:137][ 78]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.03:137][ 78]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.03:137][ 78]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.03:138][ 78]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.03:140][ 78]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.03:176][ 78]LogAudio: Display: Waited 35.714298 ms for audio thread.
+[2022.12.17-12.38.03:180][ 78]LogAudio: Display: Waited 39.762100 ms for audio thread.
+[2022.12.17-12.38.03:182][ 78]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.03:188][ 78]LogUObjectHash: Compacting FUObjectHashTables data took   0.71ms
+[2022.12.17-12.38.03:192][ 78]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.03:381][ 78]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.03:382][ 78]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.03:383][ 78]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.03:391][ 78]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.03
+[2022.12.17-12.38.03:392][ 78]LogWorld: Bringing up level for play took: 0.009238
+[2022.12.17-12.38.03:399][ 78]LogLoad: Took 0.261887 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.03:399][ 78]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482462] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.03:637][ 81]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482462] 로비로 이동합니다.
+[2022.12.17-12.38.04:150][139]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.04:150][139]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.04:150][139]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.04:151][139]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.04:153][139]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.04:183][139]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.04:189][139]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2022.12.17-12.38.04:194][139]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.04:372][139]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.04:372][139]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.04:373][139]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.04:381][139]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.04
+[2022.12.17-12.38.04:382][139]LogWorld: Bringing up level for play took: 0.008877
+[2022.12.17-12.38.04:386][139]LogLoad: Took 0.236635 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.04:387][139]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482402] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.04:647][152]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482402] 로비로 이동합니다.
+[2022.12.17-12.38.05:157][215]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.05:157][215]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.05:157][215]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.05:158][215]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.05:160][215]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.05:196][215]LogAudio: Display: Waited 35.370102 ms for audio thread.
+[2022.12.17-12.38.05:200][215]LogAudio: Display: Waited 39.770000 ms for audio thread.
+[2022.12.17-12.38.05:203][215]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.05:208][215]LogUObjectHash: Compacting FUObjectHashTables data took   0.66ms
+[2022.12.17-12.38.05:214][215]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.05:393][215]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.05:394][215]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.05:395][215]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.05:402][215]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.05
+[2022.12.17-12.38.05:403][215]LogWorld: Bringing up level for play took: 0.007388
+[2022.12.17-12.38.05:407][215]LogLoad: Took 0.249352 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.05:407][215]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482342] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.05:651][221]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482342] 로비로 이동합니다.
+[2022.12.17-12.38.06:161][283]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.06:161][283]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.06:161][283]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.06:162][283]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.06:164][283]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.06:200][283]LogAudio: Display: Waited 35.810501 ms for audio thread.
+[2022.12.17-12.38.06:210][283]LogAudio: Display: Waited 46.199600 ms for audio thread.
+[2022.12.17-12.38.06:213][283]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.06:219][283]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2022.12.17-12.38.06:224][283]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.06:402][283]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.06:403][283]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.06:403][283]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.06:410][283]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.06
+[2022.12.17-12.38.06:411][283]LogWorld: Bringing up level for play took: 0.007184
+[2022.12.17-12.38.06:415][283]LogLoad: Took 0.255203 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.06:416][283]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482282] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.06:655][292]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482282] 로비로 이동합니다.
+[2022.12.17-12.38.07:167][354]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.07:167][354]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.07:167][354]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.07:168][354]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.07:170][354]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.07:210][354]LogAudio: Display: Waited 39.890598 ms for audio thread.
+[2022.12.17-12.38.07:213][354]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.07:218][354]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2022.12.17-12.38.07:223][354]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.07:411][354]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.07:412][354]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.07:412][354]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.07:424][354]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.07
+[2022.12.17-12.38.07:425][354]LogWorld: Bringing up level for play took: 0.012129
+[2022.12.17-12.38.07:430][354]LogLoad: Took 0.263554 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.07:430][354]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482222] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.07:670][361]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482222] 로비로 이동합니다.
+[2022.12.17-12.38.08:181][423]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.08:181][423]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.08:181][423]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.08:182][423]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.08:184][423]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.08:212][423]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.08:218][423]LogUObjectHash: Compacting FUObjectHashTables data took   0.74ms
+[2022.12.17-12.38.08:223][423]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.08:400][423]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.08:401][423]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.08:401][423]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.08:412][423]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.08
+[2022.12.17-12.38.08:414][423]LogWorld: Bringing up level for play took: 0.012110
+[2022.12.17-12.38.08:418][423]LogLoad: Took 0.237019 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.08:418][423]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482162] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.08:681][432]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482162] 로비로 이동합니다.
+[2022.12.17-12.38.09:187][494]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.09:187][494]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.09:187][494]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.09:188][494]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.09:190][494]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.09:227][494]LogAudio: Display: Waited 35.849602 ms for audio thread.
+[2022.12.17-12.38.09:240][494]LogAudio: Display: Waited 48.861500 ms for audio thread.
+[2022.12.17-12.38.09:242][494]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.09:248][494]LogUObjectHash: Compacting FUObjectHashTables data took   0.65ms
+[2022.12.17-12.38.09:253][494]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.09:436][494]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.09:437][494]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.09:437][494]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.09:448][494]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.09
+[2022.12.17-12.38.09:450][494]LogWorld: Bringing up level for play took: 0.011579
+[2022.12.17-12.38.09:454][494]LogLoad: Took 0.266060 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.09:454][494]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482102] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.09:693][501]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482102] 로비로 이동합니다.
+[2022.12.17-12.38.10:204][563]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.10:204][563]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.10:204][563]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.10:205][563]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.10:207][563]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.10:243][563]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.10:248][563]LogUObjectHash: Compacting FUObjectHashTables data took   0.70ms
+[2022.12.17-12.38.10:254][563]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.10:432][563]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.10:433][563]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.10:433][563]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.10:441][563]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.10
+[2022.12.17-12.38.10:442][563]LogWorld: Bringing up level for play took: 0.008352
+[2022.12.17-12.38.10:447][563]LogLoad: Took 0.242957 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.10:447][563]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482042] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.10:698][571]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147482042] 로비로 이동합니다.
+[2022.12.17-12.38.11:207][633]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.11:207][633]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.11:207][633]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.11:208][633]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.11:210][633]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.11:243][633]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.11:248][633]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2022.12.17-12.38.11:253][633]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.11:431][633]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.11:432][633]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.11:433][633]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.11:444][633]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.11
+[2022.12.17-12.38.11:446][633]LogWorld: Bringing up level for play took: 0.012111
+[2022.12.17-12.38.11:450][633]LogLoad: Took 0.242743 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.11:450][633]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481982] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.11:701][642]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481982] 로비로 이동합니다.
+[2022.12.17-12.38.12:214][703]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.12:214][703]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.12:214][703]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.12:215][703]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.12:217][703]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.12:243][703]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.12:248][703]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2022.12.17-12.38.12:254][703]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.12:432][703]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.12:433][703]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.12:433][703]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.12:442][703]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.12
+[2022.12.17-12.38.12:443][703]LogWorld: Bringing up level for play took: 0.009011
+[2022.12.17-12.38.12:447][703]LogLoad: Took 0.233739 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.12:448][703]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481922] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.12:709][712]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481922] 로비로 이동합니다.
+[2022.12.17-12.38.13:218][770]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.13:218][770]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.13:218][770]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.13:219][770]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.13:222][770]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.13:258][770]LogAudio: Display: Waited 35.480000 ms for audio thread.
+[2022.12.17-12.38.13:270][770]LogAudio: Display: Waited 47.676701 ms for audio thread.
+[2022.12.17-12.38.13:273][770]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.13:277][770]LogUObjectHash: Compacting FUObjectHashTables data took   0.73ms
+[2022.12.17-12.38.13:282][770]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.13:469][770]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.13:470][770]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.13:470][770]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.13:478][770]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.13
+[2022.12.17-12.38.13:479][770]LogWorld: Bringing up level for play took: 0.008610
+[2022.12.17-12.38.13:483][770]LogLoad: Took 0.264892 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.13:484][770]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481862] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.13:727][777]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481862] 로비로 이동합니다.
+[2022.12.17-12.38.14:236][832]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.14:236][832]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.14:236][832]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.14:237][832]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.14:239][832]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.14:273][832]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.14:279][832]LogUObjectHash: Compacting FUObjectHashTables data took   0.70ms
+[2022.12.17-12.38.14:283][832]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.14:474][832]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.14:475][832]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.14:476][832]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.14:484][832]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.14
+[2022.12.17-12.38.14:485][832]LogWorld: Bringing up level for play took: 0.008673
+[2022.12.17-12.38.14:490][832]LogLoad: Took 0.253094 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.14:491][832]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481802] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.14:731][842]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481802] 로비로 이동합니다.
+[2022.12.17-12.38.15:241][903]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.15:241][903]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.15:241][903]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.15:242][903]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.15:244][903]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.15:273][903]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.15:278][903]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2022.12.17-12.38.15:284][903]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.15:470][903]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.15:472][903]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.15:472][903]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.15:480][903]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.15
+[2022.12.17-12.38.15:481][903]LogWorld: Bringing up level for play took: 0.008206
+[2022.12.17-12.38.15:485][903]LogLoad: Took 0.243962 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.15:486][903]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481742] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.15:736][910]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481742] 로비로 이동합니다.
+[2022.12.17-12.38.16:249][967]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.16:249][967]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.16:249][967]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.16:251][967]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.16:253][967]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.16:300][967]LogAudio: Display: Waited 46.931698 ms for audio thread.
+[2022.12.17-12.38.16:303][967]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.16:309][967]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2022.12.17-12.38.16:314][967]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.16:505][967]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.16:506][967]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.16:506][967]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.16:515][967]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.16
+[2022.12.17-12.38.16:515][967]LogWorld: Bringing up level for play took: 0.008718
+[2022.12.17-12.38.16:520][967]LogLoad: Took 0.270879 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.16:520][967]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481682] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.16:753][974]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481682] 로비로 이동합니다.
+[2022.12.17-12.38.17:263][ 31]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.17:263][ 31]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.17:263][ 31]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.17:264][ 31]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.17:266][ 31]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.17:303][ 31]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.17:308][ 31]LogUObjectHash: Compacting FUObjectHashTables data took   0.71ms
+[2022.12.17-12.38.17:314][ 31]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.17:496][ 31]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.17:497][ 31]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.17:497][ 31]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.17:505][ 31]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.17
+[2022.12.17-12.38.17:506][ 31]LogWorld: Bringing up level for play took: 0.008007
+[2022.12.17-12.38.17:510][ 31]LogLoad: Took 0.245990 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.17:510][ 31]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481622] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.17:756][ 41]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481622] 로비로 이동합니다.
+[2022.12.17-12.38.18:266][103]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.18:266][103]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.18:266][103]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.18:267][103]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.18:269][103]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.18:303][103]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.18:308][103]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2022.12.17-12.38.18:314][103]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.18:522][103]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.18:525][103]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.18:526][103]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.18:542][103]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.18
+[2022.12.17-12.38.18:544][103]LogWorld: Bringing up level for play took: 0.016311
+[2022.12.17-12.38.18:550][103]LogLoad: Took 0.283938 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.18:550][103]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481562] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.18:763][107]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481562] 로비로 이동합니다.
+[2022.12.17-12.38.19:275][167]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.19:275][167]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.19:275][167]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.19:276][167]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.19:278][167]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.19:302][167]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.19:308][167]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2022.12.17-12.38.19:313][167]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.19:501][167]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.19:502][167]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.19:503][167]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.19:512][167]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.19
+[2022.12.17-12.38.19:513][167]LogWorld: Bringing up level for play took: 0.009262
+[2022.12.17-12.38.19:517][167]LogLoad: Took 0.242325 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.19:517][167]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481502] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.19:770][175]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481502] 로비로 이동합니다.
+[2022.12.17-12.38.20:282][227]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.20:283][227]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.20:283][227]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.20:285][227]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.20:287][227]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.20:312][227]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.20:319][227]LogUObjectHash: Compacting FUObjectHashTables data took   0.75ms
+[2022.12.17-12.38.20:325][227]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.20:534][227]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.20:535][227]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.20:536][227]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.20:545][227]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.20
+[2022.12.17-12.38.20:546][227]LogWorld: Bringing up level for play took: 0.009786
+[2022.12.17-12.38.20:550][227]LogLoad: Took 0.267808 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.20:550][227]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481442] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.20:784][234]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481442] 로비로 이동합니다.
+[2022.12.17-12.38.21:300][286]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.21:300][286]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.21:300][286]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.21:301][286]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.21:305][286]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.21:332][286]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.21:338][286]LogUObjectHash: Compacting FUObjectHashTables data took   0.69ms
+[2022.12.17-12.38.21:344][286]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.21:539][286]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.21:541][286]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.21:541][286]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.21:547][286]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.21
+[2022.12.17-12.38.21:548][286]LogWorld: Bringing up level for play took: 0.006938
+[2022.12.17-12.38.21:552][286]LogLoad: Took 0.252401 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.21:553][286]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481382] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.21:809][293]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481382] 로비로 이동합니다.
+[2022.12.17-12.38.22:316][346]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.22:316][346]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.22:316][346]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.22:317][346]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.22:319][346]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.22:355][346]LogAudio: Display: Waited 35.583500 ms for audio thread.
+[2022.12.17-12.38.22:360][346]LogAudio: Display: Waited 40.966103 ms for audio thread.
+[2022.12.17-12.38.22:363][346]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.22:368][346]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2022.12.17-12.38.22:373][346]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.22:566][346]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.22:567][346]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.22:567][346]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.22:576][346]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.22
+[2022.12.17-12.38.22:577][346]LogWorld: Bringing up level for play took: 0.009308
+[2022.12.17-12.38.22:583][346]LogLoad: Took 0.267039 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.22:583][346]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481322] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.22:810][355]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481322] 로비로 이동합니다.
+[2022.12.17-12.38.23:322][412]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.23:322][412]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.23:322][412]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.23:323][412]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.23:325][412]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.23:363][412]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.23:368][412]LogUObjectHash: Compacting FUObjectHashTables data took   0.60ms
+[2022.12.17-12.38.23:373][412]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.23:554][412]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.23:555][412]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.23:555][412]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.23:561][412]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.23
+[2022.12.17-12.38.23:562][412]LogWorld: Bringing up level for play took: 0.006383
+[2022.12.17-12.38.23:566][412]LogLoad: Took 0.243935 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.23:566][412]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481262] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.23:821][420]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481262] 로비로 이동합니다.
+[2022.12.17-12.38.24:332][475]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.24:332][475]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.24:332][475]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.24:333][475]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.24:336][475]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.24:362][475]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.24:367][475]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2022.12.17-12.38.24:372][475]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.24:575][475]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.24:576][475]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.24:576][475]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.24:586][475]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.24
+[2022.12.17-12.38.24:587][475]LogWorld: Bringing up level for play took: 0.010301
+[2022.12.17-12.38.24:591][475]LogLoad: Took 0.258242 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.24:591][475]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481202] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.24:833][482]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481202] 로비로 이동합니다.
+[2022.12.17-12.38.25:342][532]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.25:343][532]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.25:343][532]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.25:343][532]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.25:345][532]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.25:383][532]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.25:388][532]LogUObjectHash: Compacting FUObjectHashTables data took   0.66ms
+[2022.12.17-12.38.25:393][532]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.25:578][532]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.25:579][532]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.25:579][532]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.25:588][532]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.25
+[2022.12.17-12.38.25:590][532]LogWorld: Bringing up level for play took: 0.009672
+[2022.12.17-12.38.25:595][532]LogLoad: Took 0.253237 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.25:596][532]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481142] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.25:841][539]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481142] 로비로 이동합니다.
+[2022.12.17-12.38.26:348][586]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.26:348][586]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.26:348][586]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.26:350][586]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.26:356][586]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.26:393][586]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.26:401][586]LogUObjectHash: Compacting FUObjectHashTables data took   0.66ms
+[2022.12.17-12.38.26:407][586]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.26:595][586]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.26:596][586]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.26:596][586]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.26:604][586]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.26
+[2022.12.17-12.38.26:605][586]LogWorld: Bringing up level for play took: 0.008235
+[2022.12.17-12.38.26:609][586]LogLoad: Took 0.260210 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.26:609][586]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481082] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.26:846][595]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481082] 로비로 이동합니다.
+[2022.12.17-12.38.27:362][651]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.27:362][651]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.27:362][651]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.27:364][651]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.27:366][651]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.27:393][651]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.27:399][651]LogUObjectHash: Compacting FUObjectHashTables data took   1.31ms
+[2022.12.17-12.38.27:404][651]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.27:594][651]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.27:595][651]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.27:595][651]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.27:605][651]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.27
+[2022.12.17-12.38.27:606][651]LogWorld: Bringing up level for play took: 0.009514
+[2022.12.17-12.38.27:611][651]LogLoad: Took 0.249528 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.27:611][651]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481022] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.27:857][658]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147481022] 로비로 이동합니다.
+[2022.12.17-12.38.28:368][715]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.28:368][715]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.28:368][715]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.28:369][715]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.28:371][715]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.28:410][715]LogAudio: Display: Waited 38.608498 ms for audio thread.
+[2022.12.17-12.38.28:412][715]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.28:419][715]LogUObjectHash: Compacting FUObjectHashTables data took   0.72ms
+[2022.12.17-12.38.28:424][715]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.28:628][715]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.28:628][715]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.28:629][715]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.28:639][715]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.28
+[2022.12.17-12.38.28:641][715]LogWorld: Bringing up level for play took: 0.011107
+[2022.12.17-12.38.28:646][715]LogLoad: Took 0.278383 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.28:647][715]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147480962] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.28:873][722]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147480962] 로비로 이동합니다.
+[2022.12.17-12.38.29:380][778]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.29:380][778]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.29:380][778]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.29:382][778]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.29:385][778]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.29:422][778]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.29:430][778]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2022.12.17-12.38.29:434][778]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.29:623][778]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.29:624][778]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.29:624][778]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.29:632][778]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.29
+[2022.12.17-12.38.29:633][778]LogWorld: Bringing up level for play took: 0.007964
+[2022.12.17-12.38.29:637][778]LogLoad: Took 0.255839 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.29:637][778]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147480902] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.29:875][786]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147480902] 로비로 이동합니다.
+[2022.12.17-12.38.30:384][839]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.30:384][839]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.30:384][839]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.30:386][839]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.30:391][839]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.30:422][839]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.30:428][839]LogUObjectHash: Compacting FUObjectHashTables data took   0.71ms
+[2022.12.17-12.38.30:433][839]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.30:644][839]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.30:645][839]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.30:646][839]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.30:655][839]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.30
+[2022.12.17-12.38.30:656][839]LogWorld: Bringing up level for play took: 0.010165
+[2022.12.17-12.38.30:661][839]LogLoad: Took 0.276407 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.30:661][839]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147480842] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.30:884][842]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147480842] 로비로 이동합니다.
+[2022.12.17-12.38.31:398][889]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.31:398][889]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.31:398][889]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.31:400][889]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.31:406][889]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.31:442][889]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.31:448][889]LogUObjectHash: Compacting FUObjectHashTables data took   0.66ms
+[2022.12.17-12.38.31:454][889]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.31:654][889]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.31:655][889]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.31:655][889]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.31:663][889]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.31
+[2022.12.17-12.38.31:665][889]LogWorld: Bringing up level for play took: 0.008787
+[2022.12.17-12.38.31:670][889]LogLoad: Took 0.270845 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.31:671][889]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147480782] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.31:895][895]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147480782] 로비로 이동합니다.
+[2022.12.17-12.38.32:405][949]LogNet: Browse: /Game/Level/Lobby
+[2022.12.17-12.38.32:405][949]LogLoad: LoadMap: /Game/Level/Lobby
+[2022.12.17-12.38.32:405][949]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.32:406][949]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.32:409][949]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.12.17-12.38.32:445][949]LogAudio: Display: Waited 35.374897 ms for audio thread.
+[2022.12.17-12.38.32:450][949]LogAudio: Display: Waited 40.720898 ms for audio thread.
+[2022.12.17-12.38.32:452][949]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.12.17-12.38.32:458][949]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2022.12.17-12.38.32:463][949]LogStreaming: Display: FlushAsyncLoading: 1 QueuedPackages, 0 AsyncPackages
+[2022.12.17-12.38.32:652][949]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lobby'.
+[2022.12.17-12.38.32:653][949]LogAIModule: Creating AISystem for world Lobby
+[2022.12.17-12.38.32:653][949]LogLoad: Game class is 'FirstPersonGameMode_C'
+[2022.12.17-12.38.32:662][949]LogWorld: Bringing World /Game/Level/Lobby.Lobby up for play (max tick rate 0) at 2022.12.17-21.38.32
+[2022.12.17-12.38.32:662][949]LogWorld: Bringing up level for play took: 0.007965
+[2022.12.17-12.38.32:666][949]LogLoad: Took 0.261439 seconds to LoadMap(/Game/Level/Lobby)
+[2022.12.17-12.38.32:666][949]LogBlueprintUserMessages: [FirstPersonCharacter_C_2147480722] 에너지가 모두 소모되었습니다.
+[2022.12.17-12.38.32:674][950]LogSlate: Request Window 'Final (64-bit Development PCD3D_SM5) ' being destroyed
+[2022.12.17-12.38.32:864][950]LogSlate: Window 'Final (64-bit Development PCD3D_SM5) ' being destroyed
+[2022.12.17-12.38.32:866][950]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.12.17-12.38.32:867][950]LogEngine: All Windows Closed
+[2022.12.17-12.38.32:867][950]LogWindows: FPlatformMisc::RequestExit(0)
+[2022.12.17-12.38.32:867][950]LogWindows: FPlatformMisc::RequestExitWithStatus(0, 0)
+[2022.12.17-12.38.32:867][950]LogCore: Engine exit requested (reason: Win RequestExit)
+[2022.12.17-12.38.32:867][951]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2022.12.17-12.38.32:867][951]LogInit: Display: PreExit Game.
+[2022.12.17-12.38.32:871][951]LogWorld: BeginTearingDown for /Game/Level/Lobby
+[2022.12.17-12.38.32:872][951]LogWorld: UWorld::CleanupWorld for Lobby, bSessionEnded=true, bCleanupResources=true
+[2022.12.17-12.38.32:874][951]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
